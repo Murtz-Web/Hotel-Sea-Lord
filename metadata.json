@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Sea Lord – Mumbai",
+  "description": "Traditional Hindustani hospitality opposite CSMT Railway Station (Platform 18) in South Mumbai. Book A/C, Non-A/C & Deluxe rooms online via StayFlexi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

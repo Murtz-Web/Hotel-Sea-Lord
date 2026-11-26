@@ -1,0 +1,7 @@
+# Preserve legacy WordPress paths and route SPA cleanly on Cloudflare Pages
+/rooms /room-gallery-view/ 301
+/rooms/ /room-gallery-view/ 301
+/hotel-search/* /room-gallery-view/ 301
+/hotel-cart/* /room-gallery-view/ 301
+/hotel-checkout/* /room-gallery-view/ 301
+/* /index.html 200
